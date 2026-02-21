@@ -1,0 +1,1 @@
+{"name":"Local: pract","url":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\ALGORITHM\\pract.cpp","tests":[{"id":1741973027139,"input":"2\na2b3c1\nx1y0z2","output":"aabbbc\nxzz"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\ALGORITHM\\pract.cpp","group":"local","local":true}
