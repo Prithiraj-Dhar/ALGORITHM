@@ -1,0 +1,1 @@
+{"name":"Local: topologicalDfs","url":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\ALGORITHM\\GRAPH\\topologicalDfs.cpp","tests":[{"id":1773762929536,"input":"4 3\n1 0\n3 0\n2 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Desktop\\hello_world\\.vscode\\ALGORITHM\\GRAPH\\topologicalDfs.cpp","group":"local","local":true}
