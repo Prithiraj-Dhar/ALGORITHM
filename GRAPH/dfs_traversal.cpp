@@ -1,28 +1,29 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-vector<int> adj_list [1005];
-bool vis[1005];
 
-void dfs(int src){
-    cout<<src<<" ";
-    vis[src]=true;
-    for(auto child : adj_list[src])
-       if(vis[child]==false)
-         dfs(child);
+
+void dfs(int src,vector<vector<int>>&adj,vector<int>&vis){
+    vis[src]=1;
+    for(auto i : adj[src]){
+        if(!vis[i]){
+            dfs(i,adj,vis);
+        }
+    }
 }
 
 int main(){
-    int n,e;
-    cin>>n>>e;
-    while(e--){
-        int a,b;
-        cin>>a>>b;
-        adj_list[a].push_back(b);
-        adj_list[b].push_back(a);
+    int n,m;
+    cin>>n>>m;
+    vector<vector<int>> adj(n);
+    vector<int> vis(n);
+    for(int i=0;i<m;i++){
+        int a,b; cin>>a>>b;
+        a--; b--; 
+        adj[a].push_back(b);
+        adj[b].push_back(a);
     }
-    memset(vis,false,sizeof(vis));
-    dfs(0);
+
     
 return 0;
 }
