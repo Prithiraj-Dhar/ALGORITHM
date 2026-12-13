@@ -1,0 +1,1 @@
+{"name":"Local: QuickSort","url":"e:\\hello_world\\.vscode\\ALGORITHM\\QuickSort.cpp","tests":[{"id":1794424566537,"input":"10\n1 3 5 0 2 6 8 4 7 9","output":""},{"id":1794426855339,"input":"5\n1 2 3 4 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\hello_world\\.vscode\\ALGORITHM\\QuickSort.cpp","group":"local","local":true}

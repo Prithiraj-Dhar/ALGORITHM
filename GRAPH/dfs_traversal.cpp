@@ -1,13 +1,14 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-
-
-void dfs(int src,vector<vector<int>>&adj,vector<int>&vis){
+const int N = 2e5+5;
+vector<vector<int>> adj(N);
+vector<int> vis(N);
+void dfs(int src){
     vis[src]=1;
     for(auto i : adj[src]){
         if(!vis[i]){
-            dfs(i,adj,vis);
+            dfs(i);
         }
     }
 }
@@ -15,8 +16,7 @@ void dfs(int src,vector<vector<int>>&adj,vector<int>&vis){
 int main(){
     int n,m;
     cin>>n>>m;
-    vector<vector<int>> adj(n);
-    vector<int> vis(n);
+    memset(vis, 0, sizeof(vis));
     for(int i=0;i<m;i++){
         int a,b; cin>>a>>b;
         a--; b--; 

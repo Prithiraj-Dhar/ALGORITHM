@@ -1,19 +1,18 @@
 #include<bits/stdc++.h>
 using namespace std;
 #define int long long
-void shortestBFS(int src,vector<int>&dis,vector<vector<int>>&adj){
+void shortestBFS(int src,vector<int>&dis,vector<vector<int>>&adj,vector<int>&vis){
     queue<int> q;
     q.push(src);
+    vis[src]=1;
     while(!q.empty()){
         int par = q.front();
         q.pop();
-
         for(auto it : adj[par]){
-            if(dis[par]+1 < dis[it]){
+            if(!vis[it]){
                 dis[it] = dis[par]+1;
-                q.push(it);
+                q.push(it); vis[it]=1;
             }
-            
         }
     }
 }
@@ -34,7 +33,7 @@ signed main(){
     // make dis of src is 0
     int src=0;
     dis[src]=0;
-    shortestBFS(src,dis,adj);
+    shortestBFS(src,dis,adj,vis);
     // dis[x] -> 1e9 means src to x not reachable!
     for(auto it : dis) cout<<it<<" ";
     cout<<endl;

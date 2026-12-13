@@ -15,8 +15,8 @@ void bfs(int src){
 
     for(auto child : adj_list[par]){
         if(!vis[child]){
-        q.push(child);
-        vis[child] = true;
+            q.push(child);
+            vis[child] = true;
         }
     }
    }
